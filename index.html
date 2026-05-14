@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness AI Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 🌐 HEADER -->
+<div class="header">
+    <div class="logo">💪 Fitness AI</div>
+
+    <div class="stats">
+        <div>👀 الزوار: <span id="visitors">0</span></div>
+        <div>🟢 الآن: <span id="online">0</span></div>
+    </div>
+</div>
+
+<!-- 🧮 MAIN -->
+<div class="container">
+
+<h1>💪 Fitness AI Calculator</h1>
+
+<div class="card">
+
+<select id="type">
+<option value="tdee">🔥 السعرات</option>
+<option value="macros">🍗 الماكروز</option>
+<option value="bmi">⚖️ BMI</option>
+<option value="1rm">🏋️ 1RM</option>
+<option value="water">💧 الماء</option>
+<option value="ai">🤖 AI Coach</option>
+</select>
+
+<input id="weight" placeholder="الوزن (kg)">
+<input id="height" placeholder="الطول (cm)">
+<input id="age" placeholder="العمر">
+
+<input id="reps" placeholder="التكرارات (1RM)" style="display:none">
+
+<select id="activity">
+<option value="1.2">🐢 خفيف</option>
+<option value="1.55">🏃 متوسط</option>
+<option value="1.9">🔥 عالي</option>
+</select>
+
+<button onclick="calculate()">احسب</button>
+
+</div>
+
+<div id="result" class="result"></div>
+
+<footer class="footer">
+© 2026 جميع الحقوق محفوظة | Fitness AI Calculator<br>
+Developer: KHIRE_EDDINE RJX7
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
